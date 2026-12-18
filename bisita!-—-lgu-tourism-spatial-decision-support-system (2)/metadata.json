@@ -1,0 +1,6 @@
+{
+  "name": "BisiTa! — LGU Tourism Spatial Decision Support System",
+  "description": "Web-based Spatial Decision Support System (SDSS) for Philippine LGUs integrating GIS mapping, KDE tourist density heatmaps, QR-based visitor tracking, survey analytics, and automated reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
